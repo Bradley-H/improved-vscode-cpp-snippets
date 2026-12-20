@@ -1,4 +1,4 @@
-# C/C++ Snippets
+# Improved C/C++ Snippets
 This extension for Visual Studio Code adds snippets for C/C++.
 
 ## Usage
